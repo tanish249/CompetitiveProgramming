@@ -1,5 +1,5 @@
-a=int(input())
-if a%4==0:
-    print(a+1)
-else:
-    print(a-1)
+import math 
+t=int(input())
+for _ in range(t):
+    a=int(input())
+    print(math.ceil(a/10))
