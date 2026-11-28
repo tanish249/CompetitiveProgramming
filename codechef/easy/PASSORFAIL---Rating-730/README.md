@@ -58,14 +58,14 @@ FAIL
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-25T12:14:33.773Z  
+**Submitted:** 2026-11-28T18:25:09.200Z  
 
 ```py
-a=int(input())
-if a%4==0:
-    print(a+1)
-else:
-    print(a-1)
+import math 
+t=int(input())
+for _ in range(t):
+    a=int(input())
+    print(math.ceil(a/10))
 ```
 
 ---
