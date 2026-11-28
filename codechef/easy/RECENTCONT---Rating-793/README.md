@@ -70,7 +70,7 @@ START38 LTIME108 LTIME108 LTIME108 START38 LTIME108
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-27T17:42:27.236Z  
+**Submitted:** 2026-11-28T18:22:32.803Z  
 
 ```py
 t=int(input())
