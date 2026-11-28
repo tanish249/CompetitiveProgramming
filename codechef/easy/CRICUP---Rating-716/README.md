@@ -51,13 +51,13 @@ YES
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-25T12:11:46.043Z  
+**Submitted:** 2026-11-28T18:30:57.989Z  
 
 ```py
 t=int(input())
 for _ in range(t):
     a,b,c=map(int,input().split())
-    h=a-b
+    h=abs(a-b)
     if c>=h:
         print("YES")
     else:
