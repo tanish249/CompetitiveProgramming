@@ -58,7 +58,7 @@ NO
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T08:23:09.532Z  
+**Submitted:** 2026-11-29T08:23:48.730Z  
 
 ```py
 t=int(input())
@@ -66,7 +66,7 @@ for _ in range(t):
     a,b,c,d=map(int,input().split())
     if a==b or a==c or a==d:
         print("YES")
-    elif a==b+c or a==c+d or a==b+d:
+    elif a==b+c or a==c+d or a==b+d or a==c+b+d:
         print("YES")
     else:
         print("NO")
