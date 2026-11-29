@@ -53,7 +53,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T12:33:06.943Z  
+**Submitted:** 2026-11-29T12:36:18.916Z  
 
 ```py
 t=int(input())
