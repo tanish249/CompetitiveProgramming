@@ -63,20 +63,11 @@ In the fifth test case, the phone is already at $100$ percent, so the required t
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T11:57:45.921Z  
+**Submitted:** 2026-11-29T11:57:51.568Z  
 
 ```py
-t=int(input())
-for _ in range(t):
-    a,b,c=map(int,input().split())
-    h=abs(80-a)
-    g=h*b
-    f=20*c
-    p=100-a
-    if a>=80:
-        print(p*c)
-    else:
-        print(g+f)
+# cook your dish here
+
 ```
 
 ---
