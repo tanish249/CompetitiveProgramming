@@ -1,5 +1,4 @@
-a=int(input())
-if 100>a:
-    print("YES")
-else:
-    print("NO")
+t=int(input())
+for _ in range(t):
+    a,b=map(int,input().split())
+    print(abs(a-b))
