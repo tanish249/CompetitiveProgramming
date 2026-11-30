@@ -64,7 +64,7 @@ After learning a musical instrument, Chef's final IQ will be $120+7=127$. Since 
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T06:47:50.511Z  
+**Submitted:** 2026-11-30T06:47:58.006Z  
 
 ```py
 a=int(input())
