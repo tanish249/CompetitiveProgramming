@@ -81,11 +81,21 @@ The valid arrangements are:
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:32:31.817Z  
+**Submitted:** 2026-11-30T13:50:31.551Z  
 
 ```py
-# cook your dish here
+import math 
 
+a=input()
+num1=list(a)
+num2=["A","E","I","O","U"]
+ans=[]
+for i in range(len(num1)):
+    if num1[i] not in num2:
+        ans.append(num1[i])
+h=len(ans)
+g=math.factorial(h)
+print(g)
 ```
 
 ---
