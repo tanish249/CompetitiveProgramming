@@ -50,7 +50,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T05:52:22.595Z  
+**Submitted:** 2026-12-02T05:52:37.629Z  
 
 ```py
 import math 
