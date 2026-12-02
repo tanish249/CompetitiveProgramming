@@ -50,16 +50,17 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T05:51:46.886Z  
+**Submitted:** 2026-12-02T05:52:22.595Z  
 
 ```py
+import math 
 t=int(input())
 for _ in range(t):
     a=int(input())
     if a==2:
         print(2)
     else:
-        print(2*a)
+        print(math.factorial(a))
 ```
 
 ---
