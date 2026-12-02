@@ -77,12 +77,12 @@ Example - Insufficient Funds
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T16:34:48.994Z  
+**Submitted:** 2026-12-02T16:35:06.102Z  
 
 ```py
 a,b=map(float,input().split())
 h=a+0.50
-if b>h and a%5==0:
+if b>=h and a%5==0:
     print(abs(h-b))
 else:
     print(b)
