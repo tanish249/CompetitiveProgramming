@@ -43,16 +43,16 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T12:02:22.769Z  
+**Submitted:** 2026-12-04T15:43:48.553Z  
 
 ```py
 t=int(input())
 for _ in range(t):
     a=int(input())
-    arr=list(map(int,str(a)))
     sum=0
-    for i in range(len(arr)):
-        sum += arr[i]
+    nums=list(map(int,str(a)))
+    for i in range(len(nums)):
+        sum += nums[i]
     print(sum)
 ```
 
