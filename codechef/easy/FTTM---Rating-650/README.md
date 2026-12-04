@@ -66,7 +66,7 @@ Therefore, the answer is `NO`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T05:34:21.310Z  
+**Submitted:** 2026-12-04T15:57:18.949Z  
 
 ```py
 nums=list(map(str,input().split()))
