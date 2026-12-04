@@ -42,7 +42,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T13:17:13.577Z  
+**Submitted:** 2026-12-04T15:39:15.617Z  
 
 ```py
 t=int(input())
@@ -53,7 +53,7 @@ for _ in range(t):
         for j in range(n-1-i):
             if nums[j]>nums[j+1]:
                 nums[j],nums[j+1]=nums[j+1],nums[j]
-    print(nums[1])
+    print(nums[-2])
 ```
 
 ---
