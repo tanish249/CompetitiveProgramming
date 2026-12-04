@@ -6,4 +6,4 @@ for _ in range(t):
         for j in range(n-1-i):
             if nums[j]>nums[j+1]:
                 nums[j],nums[j+1]=nums[j+1],nums[j]
-    print(nums[1])
+    print(nums[-2])
