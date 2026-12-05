@@ -4,4 +4,6 @@ class Solution:
         for i in nums1:
             if i in nums2:
                 ans.append(i)
-        return set(ans)
+        ans.sort()
+        return ans
+        
