@@ -85,7 +85,7 @@ There are 2 1's present in both of the arrays so the answer is `1 1`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T16:32:42.167Z  
+**Submitted:** 2026-12-05T16:33:19.136Z  
 
 ```py
 class Solution:
@@ -94,7 +94,9 @@ class Solution:
         for i in nums1:
             if i in nums2:
                 ans.append(i)
-        return set(ans)
+        ans.sort()
+        return ans
+        
 ```
 
 ---
