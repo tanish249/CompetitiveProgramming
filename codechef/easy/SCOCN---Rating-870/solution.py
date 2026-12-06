@@ -7,7 +7,7 @@ for i in range(len(nums)):
     if nums[i]==target:
         ans.append(i)
         count+=1
-h=max(ans)
+h=ans[1]
 if count==0:
     print(-1)
 elif count==1:
