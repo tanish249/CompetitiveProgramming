@@ -118,7 +118,7 @@ Therefore, the output is `1`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T06:09:07.280Z  
+**Submitted:** 2026-12-06T06:08:47.866Z  
 
 ```py
 n=int(input())
