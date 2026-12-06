@@ -118,7 +118,7 @@ Therefore, the output is `1`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T06:08:47.866Z  
+**Submitted:** 2026-12-06T06:09:32.904Z  
 
 ```py
 n=int(input())
@@ -130,7 +130,7 @@ for i in range(len(nums)):
     if nums[i]==target:
         ans.append(i)
         count+=1
-h=max(ans)
+h=ans[1]
 if count==0:
     print(-1)
 elif count==1:
