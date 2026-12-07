@@ -60,7 +60,7 @@ C
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-27T12:19:28.680Z  
+**Submitted:** 2026-12-07T08:00:49.131Z  
 
 ```py
 t=int(input())
