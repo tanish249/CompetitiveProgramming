@@ -61,14 +61,14 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T07:29:00.522Z  
+**Submitted:** 2026-12-07T07:29:30.520Z  
 
 ```py
 t=int(input())
 for _ in range(t):
     a=int(input())
     h=(round(a,-1))
-    print(100-h)
+    print(abs(100-h))
 ```
 
 ---
