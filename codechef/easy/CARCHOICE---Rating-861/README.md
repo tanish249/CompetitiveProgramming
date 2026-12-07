@@ -63,7 +63,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T11:46:57.825Z  
+**Submitted:** 2026-12-07T11:47:38.377Z  
 
 ```py
 t=int(input())
@@ -73,10 +73,10 @@ for _ in range(t):
     g=d//b
     if h==g:
         print(0)
-    elif g>h:
-        print(-1)
-    else:
+    elif h>g:
         print(1)
+    else:
+        print(-1)
 ```
 
 ---
