@@ -57,7 +57,7 @@ This gives us $S_4 = 1+0+0 = 1$, which is odd - so the binary parity of $4$ is o
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T11:34:29.281Z  
+**Submitted:** 2026-12-07T11:34:31.227Z  
 
 ```py
 t=int(input())
