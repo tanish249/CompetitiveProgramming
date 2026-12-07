@@ -80,12 +80,14 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T13:30:45.380Z  
+**Submitted:** 2026-12-07T13:31:10.985Z  
 
 ```py
 a,b,c=map(int,input().split())
 h=c*b
-if a>h:
+if h==a:
+    print("EQUAL")
+elif a>h:
     print("B")
 else:
     print('A')
