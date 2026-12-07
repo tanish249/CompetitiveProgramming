@@ -5,7 +5,7 @@ for _ in range(t):
     g=d//b
     if h==g:
         print(0)
-    elif g>h:
-        print(-1)
-    else:
+    elif h>g:
         print(1)
+    else:
+        print(-1)
