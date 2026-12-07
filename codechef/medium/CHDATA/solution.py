@@ -1,6 +1,8 @@
 a,b,c=map(int,input().split())
 h=c*b
-if a>h:
+if h==a:
+    print("EQUAL")
+elif a>h:
     print("B")
 else:
     print('A')
