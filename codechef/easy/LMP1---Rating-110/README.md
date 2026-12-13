@@ -77,12 +77,14 @@ Since $X = 10$ is equal to $Y = 10$, daily protein intake is fulfilled.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:24:04.988Z  
+**Submitted:** 2026-12-13T11:24:22.073Z  
 
 ```py
 a,b,=map(int,input().split())
 if a>=b:
     print("YES")
+else:
+    print("NO")
 ```
 
 ---
