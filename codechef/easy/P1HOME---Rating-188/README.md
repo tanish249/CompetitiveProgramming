@@ -62,7 +62,7 @@ Since $A$ is not equal to $B$, print `No`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:39:01.063Z  
+**Submitted:** 2026-12-13T12:39:01.608Z  
 
 ```py
 a,b=map(int,input().split())
